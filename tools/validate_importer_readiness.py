@@ -37,9 +37,9 @@ assert "existing.getLength() != incoming.getLength()" in extended
 assert "TYPE CONFLICT:" in extended and "TYPE SYNC FAILED:" in extended
 assert 'DataTypePath expectedPath = new DataTypePath(CATEGORY, entry.getKey());' in extended
 assert 'if (previous != null && !previous.startsWith("[MKMSZ]"))' in extended
-# 139/35 importer-confirmed 2026-10-09; +4/+3 added 2026-11-06, +10/+2 added 2026-11-07, +24/+18 and then +2/+2 added 2026-11-09, +3/+5 added 2026-11-10, pending maintainer import.
+# 139/35 importer-confirmed 2026-10-09; +4/+3 added 2026-11-06, +10/+2 added 2026-11-07, +24/+18 and then +2/+2 added 2026-11-09, +3/+5 added 2026-11-10, pending maintainer import; +3 Earth flying-monk overlay entries added 2026-12-10, pending maintainer import.
 assert len(table("functions.tsv"))==182 and len(table("globals.tsv"))==65
-assert len(table("overlay_functions.tsv"))==14 and len(table("rom_pickups.tsv"))==84
+assert len(table("overlay_functions.tsv"))==17 and len(table("rom_pickups.tsv"))==84
 bookmark=[r for r in table("bookmarks.tsv") if r["scope"]=="global" and r["category"]=="known-stock-navigation"]
 assert len(bookmark)==7 and {r["address"] for r in bookmark}=={
     "0x800B1BAC","0x800B1BD0","0x800B1D18","0x800B1D38",
