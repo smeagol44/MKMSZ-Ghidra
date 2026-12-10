@@ -13,3 +13,6 @@ overlay_wind	0x802EE9FC	27bdffc0afb1003400808821afbf0038	Clean USA Rev0 original
 overlay_wind	0x802F2CB4	27bdffe0afb1001400808821afb00010	Clean USA Rev0 original 16-byte source; loader/pickup/callback cross-check
 overlay_water	0x802F2448	27bdffe8afb0001000a080211480001f	Clean USA Rev0 original 16-byte source; loader/pickup/callback cross-check
 overlay_fire	0x802F0EBC	27bdffe8afb0001000a0802114800015	Clean USA Rev0 original 16-byte source; loader/pickup/callback cross-check
+overlay_earth	0x802ED7A4	3c04802f8c84ce2027bdffe8afbf0014	Clean USA Rev0 overlay 0x9C entry; exact byte guard
+overlay_earth	0x802EDCB8	27bdffc8afb3001c00809821afb40020	Clean USA Rev0 overlay 0x9C entry; exact byte guard
+overlay_earth	0x802ED364	27bdffd03c0400013484098c3c02802e	Clean USA Rev0 overlay 0x9C entry; exact byte guard
